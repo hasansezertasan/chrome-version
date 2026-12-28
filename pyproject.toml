@@ -62,7 +62,7 @@ dev = [
   { include-group = "test" },
 ]
 style = [
-  "basedpyright==1.40.2",
+  "basedpyright==1.40.3",
   "editorconfig-checker==3.11.1",
   "import-linter==2.17",
   "mypy==2.4.0",
